@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Company Website Reports">
+    <title>House of Rice - Test Reports & Screenshots</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .report-section {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .screenshot-grid {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+            justify-content: center;
+        }
+        .screenshot-item {
+            flex: 1;
+            min-width: 280px;
+            max-width: 350px;
+            text-align: center;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .screenshot-item img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">House of Rice</h1>
+        <nav>
+            <ul>
+                <li><a href="my-page.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="screenshots.html">Screenshots</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="report-section">
+            <h2>Project Test & Audit Reports</h2>
+            <p>Here are contrast check, W3C HTML validation, and Lighthouse performance results.</p>
+        </section>
+
+        <section class="report-section">
+            <div class="screenshot-grid">
+                <div class="screenshot-item">
+                    <img src="img/contrast.png" alt="Color Contrast Report" width="350" height="250">
+                    <p><strong>Color Contrast Report</strong><br>(contrast.png)</p>
+                </div>
+                <div class="screenshot-item">
+                    <img src="img/w3validator.png" alt="W3C Validator Report" width="350" height="250">
+                    <p><strong>W3C HTML Validator</strong><br>(w3validator.png)</p>
+                </div>
+                <div class="screenshot-item">
+                    <img src="img/lighthouse.png" alt="Lighthouse Audit Report" width="350" height="250">
+                    <p><strong>Lighthouse Audit Report</strong><br>(lighthouse.png)</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 House of Rice. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
