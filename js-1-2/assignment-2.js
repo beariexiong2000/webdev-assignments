@@ -1,5 +1,6 @@
-"use strict";
+const userName = prompt("What is your name?");
+const targetElement = document.querySelector("#target");
 
-let userName = prompt("Please enter your name:");
-
-document.querySelector("#greeting").innerText = `Hello, ${userName}!`;
+if (targetElement) {
+  targetElement.innerHTML = `Hello, ${userName}!`;
+}

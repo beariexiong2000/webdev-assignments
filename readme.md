@@ -16,4 +16,18 @@ as the course material asks. Upload the module folders to users.metropolia.fi an
 Add notes about any problems or extra features here.
 
 <!-- metropolia:progress:start -->
+
+## Completed exercises
+
+_This list is updated automatically by the Metropolia ICT extension._
+
+### HTML and CSS: company website (1 / 4 points)
+
+- 2. Get feedback from the HTML+CSS checker: ✔ completed, 1/1 test points (`html-css/`)
+
+### Python Flask server (14 / 20 points)
+
+- 1. Prime number service: ✔ completed, 1/1 test points (`flask/`)
+- 2. English-Finnish dictionary: ✔ completed, 1/1 test points (`flask/`)
+
 <!-- metropolia:progress:end -->
