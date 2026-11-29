@@ -25,9 +25,10 @@ _This list is updated automatically by the Metropolia ICT extension._
 
 - 2. Get feedback from the HTML+CSS checker: ✔ completed, 1/1 test points (`html-css/`)
 
-### Python Flask server (14 / 20 points)
+### Python Flask server (20 / 20 points)
 
 - 1. Prime number service: ✔ completed, 1/1 test points (`flask/`)
 - 2. English-Finnish dictionary: ✔ completed, 1/1 test points (`flask/`)
+- 3. Add words to the dictionary: ✔ completed, 1/1 test points (`flask/`)
 
 <!-- metropolia:progress:end -->

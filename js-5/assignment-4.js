@@ -1,0 +1,57 @@
+const form = document.querySelector("form");
+const input = document.querySelector("#query");
+const resultsDiv = document.querySelector("#results");
+
+const DEFAULT_IMAGE = "https://placehold.co/210x295?text=Not%20Found";
+
+form.addEventListener("submit", async function (evt) {
+  evt.preventDefault();
+
+  const query = input.value.trim();
+  const url = `https://api.tvmaze.com/search/shows?q=${encodeURIComponent(query)}`;
+
+  try {
+    const response = await fetch(url);
+    if (!response.ok) {
+      throw new Error(`HTTP error! status: ${response.status}`);
+    }
+
+    const data = await response.json();
+    console.log(data);
+
+    resultsDiv.innerHTML = "";
+
+    for (const item of data) {
+      const show = item.show;
+      const article = document.createElement("article");
+
+      const title = document.createElement("h2");
+      title.textContent = show.name;
+
+      const link = document.createElement("a");
+      link.href = show.url;
+      link.textContent = show.url;
+      link.target = "_blank";
+
+      const img = document.createElement("img");
+      if (show.image && show.image.medium) {
+        img.src = show.image.medium;
+      } else {
+        img.src = "https://placehold.co/210x295?text=Not%20Found";
+      }
+      img.alt = show.name;
+
+      const summary = document.createElement("div");
+      summary.innerHTML = show.summary ?? "";
+
+      article.appendChild(title);
+      article.appendChild(link);
+      article.appendChild(img);
+      article.appendChild(summary);
+
+      resultsDiv.appendChild(article);
+    }
+  } catch (error) {
+    console.error("Error fetching data:", error);
+  }
+});
